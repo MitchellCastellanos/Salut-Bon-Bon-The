@@ -18,7 +18,7 @@ The owner chose option A, "the 10th drink is free", as the program. One stamp is
 
 ## 2026-11-20 · Commercial packages and Salut Plus as the development target
 
-Packages are Essential ($1,799 setup, $49/month), **Plus** ($3,199, $79, recommended) and Premium ($4,999, $129), CAD, **proposed and not yet accepted by the client**. Premium includes Plus, Plus includes Essential. Plus adds Stripe payments, customer accounts, history and favorites, Salut Rewards 9+1, digital QR card, **Apple Wallet**, automated notifications and basic analytics. Referrals, birthday promotions, advanced analytics, scheduled campaigns, promo codes and gift cards are Premium and are not built during Plus. Apple Wallet is Plus, not Premium (the former Premium roadmap entry is withdrawn). See [COMMERCIAL.md](COMMERCIAL.md).
+Packages are Essential ($1,799 setup, $49/month), **Plus** ($3,199, $79, recommended) and Premium ($4,999, $129), CAD, **proposed and not yet accepted by the client**. Premium includes Plus, Plus includes Essential. Plus adds Stripe payments, customer accounts, history and favorites, Salut Rewards 9+1, digital QR card, **Apple Wallet**, automated notifications and basic analytics. Referrals, birthday promotions, advanced analytics, scheduled campaigns, promo codes and gift cards are Premium and are not built during Plus. Apple Wallet is Plus, not Premium (the former Premium roadmap entry is withdrawn).
 
 ## 2026-11-20 · Wallet and printed QR use a separate stable identification token
 

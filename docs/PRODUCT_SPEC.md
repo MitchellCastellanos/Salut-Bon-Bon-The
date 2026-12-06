@@ -1,6 +1,6 @@
 # Product specification
 
-What Salut Plus must do and how it is accepted. This file never states whether something is built: implementation state lives only in [PROJECT_STATUS.md](PROJECT_STATUS.md). Packages and prices: [COMMERCIAL.md](COMMERCIAL.md). Architecture, configuration and security: [TECHNICAL.md](TECHNICAL.md).
+What Salut Plus must do and how it is accepted. This file never states whether something is built: implementation state lives only in [PROJECT_STATUS.md](PROJECT_STATUS.md). Architecture, configuration and security: [TECHNICAL.md](TECHNICAL.md).
 
 ## Roles
 
