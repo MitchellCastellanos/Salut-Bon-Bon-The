@@ -1,6 +1,6 @@
 # Project status
 
-**Updated 2026-11-20**: audit and consolidation on `main` @ `fd93a18` plus the scope documents, followed by the Salut Plus implementation pass. This is the only document that says what is built. Statuses are **IMPLEMENTED / PARTIAL / ABSENT / BLOCKED** and rest on code, migrations and tests inspected in this audit, never on earlier prose. Requirements: [PRODUCT_SPEC.md](PRODUCT_SPEC.md). Packages: [COMMERCIAL.md](COMMERCIAL.md). Technical detail: [TECHNICAL.md](TECHNICAL.md).
+**Updated 2026-11-20**: audit and consolidation on `main` @ `fd93a18` plus the scope documents, followed by the Salut Plus implementation pass. This is the only document that says what is built. Statuses are **IMPLEMENTED / PARTIAL / ABSENT / BLOCKED** and rest on code, migrations and tests inspected in this audit, never on earlier prose. Requirements: [PRODUCT_SPEC.md](PRODUCT_SPEC.md). Technical detail: [TECHNICAL.md](TECHNICAL.md).
 
 ## Verified
 
